@@ -21,7 +21,7 @@
 - [Resource - The Good, Terminology](2026-Q4/Resources/TheGood-Terminology.pdf)
 - [Resource - Progressive Christianity Outcomes](2026-Q4/Resources/ProgressiveChristianityAndTheChurchesOfChrist.pdf)
 - [Resource - The 1 Timothy 2:9-15 Debate](2026-Q1/Resources/1Timothy2-Exegesis.pdf)
-- [Resource - One Test, Two Covenants](2026-Q4/Resources/OneFaithTestTwoCovenants-Extended.pdf)
+- [Resource - One Test, Two Covenants](2026-Q4/Resources/OneFaithTestTwoCovenants.pdf)
 
 ## Commentary
 
