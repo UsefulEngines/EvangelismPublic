@@ -20,7 +20,7 @@
 - [Resource - The Three Types of God's Will](2026-Q4/Resources/TheThreeTypesOfGodsWill.pdf)
 - [Resource - The Good, Terminology](2026-Q4/Resources/TheGood-Terminology.pdf)
 - [Resource - Progressive Christianity Outcomes](2026-Q4/Resources/ProgressiveChristianityAndTheChurchesOfChrist.pdf)
-- [Resource - The 1 Timothy 2:9-15 Debate](2026-Q1/Resources/1Timothy2-Exegesis.pdf)
+- [Resource - The 1 Timothy 2:7-15 Debate](2026-Q1/Resources/1Timothy2-Exegesis.pdf)
 - [Resource - One Test, Two Covenants](2026-Q4/Resources/OneFaithTestTwoCovenants.pdf)
 
 ## Commentary
@@ -36,7 +36,7 @@
 - [The Rise of Man-Made Systems](2026-Q3/Devotionals/TheRiseOfManmadeSystems.pdf)
 - [The Purpose of the Good, and how Sacrifice Reveals It](2026-Q3/Devotionals/ThePurposeOfTheGood-v2.pdf)
 - [Trained to Discern the Difference](2026-Q3/Devotionals/TrainedToTellTheDIfference.pdf)
-- [The Debate of this Generation - 1 Timothy 2:9-15](2026-Q1/Resources/1Timothy2-Exegesis.pdf)
+- [The Debate of this Generation - 1 Timothy 2:7-15](2026-Q1/Resources/1Timothy2-Exegesis.pdf)
 - [Eldership and Teaching Authority](2026-Q1/Resources/OversightTeaching.pdf)
 - [Progressive Christianity Outcomes - Full](2026-Q4/Resources/ProgressiveChristianityAndItsOutcomes.pdf)
 - [The Last Eldership](2026-Q4/Resources/The-Last-Eldership.pdf)
