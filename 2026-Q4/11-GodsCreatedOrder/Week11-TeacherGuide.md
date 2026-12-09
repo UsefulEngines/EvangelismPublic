@@ -1,6 +1,6 @@
 # Week 11 Teacher Guide: God's Created Order in the Assembly
 
-*The Obedience of Faith, Week 11 of 12. Closes Unit IV (God's House). 
+*The Obedience of Faith, Week 11 of 12. Unit IV (God's House). 
 Companion to `Week11-GodsCreatedOrder.pptx`. 
 Scripture from the NET Bible.*
 
