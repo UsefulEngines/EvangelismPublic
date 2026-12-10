@@ -12,7 +12,7 @@ Scripture from the NET Bible.*
 
 **Where this sits in the arc:** Units I–II built the vocabulary (the Good, the four layers, sincerity's failure) and the method (Berean discernment, truth-anchored love). Unit III now shows the *mechanism God actually uses* to bring faith from invisible to visible (testing), and traces it from Eden to Christ to the church (next week). This week is the survey; Weeks 8–9 land it on us.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/507922c87c9dcea068261dbaeae471be07d90f87/2026-Q4/07-FaithTests/Week07-FaithTestsAcrossCovenants.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/07-FaithTests/Week07-FaithTestsAcrossCovenants.pdf)
 
 ---
 

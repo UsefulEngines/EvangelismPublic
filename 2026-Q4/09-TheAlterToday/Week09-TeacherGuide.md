@@ -16,7 +16,7 @@ Scripture from the NET Bible.*
 
 **A third thread, new this week: the worldview audit.** Romans 12:2 assumes we are already being shaped by "this present age." Segment 4 and the discussion now include a short reflection on *where we learned to think about God, the body, and the self*, built on the Romans 1 ↔ Romans 12 parallel. Background, the "two errors, one root" frame, and extra questions are in `Week09-WorldviewSupplement.md`. Scripture is the test, not world-view lineage: tracing where an ideological assumption came from helps us notice it; it never refutes it. 
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/507922c87c9dcea068261dbaeae471be07d90f87/2026-Q4/09-TheAlterToday/Week09-TheAltarToday.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/09-TheAlterToday/Week09-TheAltarToday.pdf)
 
 ---
 

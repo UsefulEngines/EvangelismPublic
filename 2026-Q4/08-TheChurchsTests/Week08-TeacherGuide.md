@@ -12,7 +12,7 @@ Scripture from the NET Bible.*
 
 **Where this sits in the arc:** Week 7 surveyed the covenant tests from Eden to Christ and ended on "salvation to all who obey him" (Heb 5:9). This week takes that "obey him" and asks: concretely, what does the New Covenant ask? Week 9 then narrows further to the living sacrifice (Rom 12): the reading assignment already points there.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/507922c87c9dcea068261dbaeae471be07d90f87/2026-Q4/08-TheChurchsTests/Week08-TheChurchsTests.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/08-TheChurchsTests/Week08-TheChurchsTests.pdf)
 
 ---
 

@@ -12,7 +12,7 @@ Scripture from the NET Bible.*
 
 **Where this sits in the arc:** Week 5 taught discernment as a discipline (soft heart, hard questions). Week 6 applies it to the hardest case: the moment when a *good* thing, compassion, is used to override God's word, exactly as a good thing (wisdom, being like God) was used in Eden. This closes Unit II and hands off to Unit III (Testing), where the reading assignment already points.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/507922c87c9dcea068261dbaeae471be07d90f87/2026-Q4/06-LoveCompassionTruth/Week06-LoveCompassionAndTruth.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/06-LoveCompassionTruth/Week06-LoveCompassionAndTruth.pdf)
 
 ---
 

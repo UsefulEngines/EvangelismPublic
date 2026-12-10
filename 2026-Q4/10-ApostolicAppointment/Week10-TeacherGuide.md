@@ -16,7 +16,7 @@ Scripture from the NET Bible.*
 
 **Where this sits in the arc:** Unit III (Testing) just closed. Unit IV asks how God's house is ordered. This week is the *foundational principle* (authority's source); next week is the *application* (roles in the assembly). Week 12 then moves to the household and commission. The course's whole method ("read like a Berean, test the teacher") was in a real sense building toward the class's ability to handle *these two weeks* charitably.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/507922c87c9dcea068261dbaeae471be07d90f87/2026-Q4/10-ApostolicAppointment/Week10-ApostolicAppointment.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/10-ApostolicAppointment/Week10-ApostolicAppointment.pdf)
 
 ---
 

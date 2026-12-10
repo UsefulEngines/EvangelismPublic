@@ -10,7 +10,7 @@ Scripture from the NET Bible.*
 
 **Where this sits in the arc:** Week 4 secured the gift (grace, given-righteousness). This week teaches how to tell the gift from its counterfeits, which is why it opens with the question of whether the sacred can be *known* at all, and answers from 1 Corinthians 2 before teaching any technique. Order matters: discernment is a Spirit-given *faculty* before it is a human *skill*. Teach that sequence or the whole thing curdles into pride.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/1c42f1a07802aa490275fc1f46566d18c83e88c9/2026-Q4/05-TheBereanMethod/Week05-TheBereanMethod.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/05-TheBereanMethod/Week05-TheBereanMethod.pdf)
 
 ---
 

@@ -6,14 +6,14 @@ Scripture from the NET Bible.*
 
 ---
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/c92ea79f26d90b5ff2fda7f5a2d542a70f313769/2026-Q4/11-GodsCreatedOrder/Week11-GodsCreatedOrder.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/11-GodsCreatedOrder/Week11-GodsCreatedOrder.pdf)
 
 ---
 
-[One Faith Test, Two Covenants](https://github.com/UsefulEngines/EvangelismPublic/blob/c92ea79f26d90b5ff2fda7f5a2d542a70f313769/2026-Q4/Resources/OneFaithTestTwoCovenants.pdf)
+[One Faith Test, Two Covenants](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/Resources/OneFaithTestTwoCovenants.pdf)
 
 ---
 
-[1 Timothy 2 - Exegesis](https://github.com/UsefulEngines/EvangelismPublic/blob/c92ea79f26d90b5ff2fda7f5a2d542a70f313769/2026-Q1/Resources/1Timothy2-Exegesis.pdf)
+[1 Timothy 2 - Exegesis](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q1/Resources/1Timothy2-Exegesis.pdf)
 
 ---

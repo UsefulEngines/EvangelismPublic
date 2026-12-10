@@ -10,7 +10,7 @@ Scripture from the NET Bible.*
 
 **Where this sits in the arc:** Weeks 1–3 diagnosed. This is the turn. The emotional job of the hour is *relief*: the class has been shown that sincerity and results both fail as standards, and some thoughtful members are quietly wondering whether they themselves are sincere-but-lost. The answer is not "try harder to be sincere in the right way." The answer is a different righteousness altogether, received rather than achieved. Lead with that relief; don't make them wait for it.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/0bfac433ec0491607228f68eb53ed166d6382c6c/2026-Q4/04-TwoRighteousnesses/Week04-TwoRighteousnesses.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/04-TwoRighteousnesses/Week04-TwoRighteousnesses.pdf)
 
 ---
 

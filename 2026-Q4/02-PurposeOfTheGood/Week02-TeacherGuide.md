@@ -6,7 +6,7 @@
 
 **What this week must accomplish (and nothing more):** plant three sentences the class can repeat: *the Good has a source; its purpose is union; recognizing it is trained by practice.* Every later week hangs on those three. Resist covering sacrifice, testing, or church order this week; the road slide previews them and that is enough.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/0bfac433ec0491607228f68eb53ed166d6382c6c/2026-Q4/02-PurposeOfTheGood/Week02-PurposeOfTheGood.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/02-PurposeOfTheGood/Week02-PurposeOfTheGood.pdf)
 
 ---
 

@@ -12,7 +12,7 @@ Scripture from the NET Bible.*
 
 **A tone warning, read this first:** this is the week most easily preached as harshness: an angry God zapping people over technicalities. That reading is false, and it will lose half your class. The point is never that God is severe about details; it is that God's *holiness* is real and man's presumption is real, and that God, precisely because He wants union (Week 1), tells us how to approach Him rather than leaving us to guess. The severity in these accounts is the exception that reveals the stakes, recorded so the pattern could be seen. Teach reverence, not fear of tripwires.
 
-[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/0bfac433ec0491607228f68eb53ed166d6382c6c/2026-Q4/03-GoodIntentions/Week03-GoodIntentionsAreNotEnough.pdf)
+[Presentation](https://github.com/UsefulEngines/EvangelismPublic/blob/main/2026-Q4/03-GoodIntentions/Week03-GoodIntentionsAreNotEnough.pdf)
 
 ---
 
