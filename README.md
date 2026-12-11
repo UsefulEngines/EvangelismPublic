@@ -43,9 +43,10 @@
 
 ## Recommended Topics
 
-- [Course - God of Promises](2025-Q4/Promises_of_God_Outline.pdf) - God's character, the basis for both promise and covenant.
-- [Course - God of Righteousness](2026-Q1/RighteousnessOutline.pdf) - God's righteousness versus mankind's attempts at morality.
-- [Course - The Gospel](2026-Q2/Romans-2026-Q2.pdf) - Paul the Apostle's seminal message to the church in Rome.
-- [Course - Church Unity](2025-Q3/Unity-Outline.pdf) - A call to Reconciliation and the Obedience of Faith.
+- [Course - God of Promises](https://github.com/usefulengines/EvangelismPublic/tree/main/2025-Q4) - God's character, the basis for both promise and covenant.
+- [Course - God of Righteousness](https://github.com/usefulengines/EvangelismPublic/tree/main/2026-Q1) - God's righteousness versus mankind's attempts at morality.
+- [Course - The Gospel](https://github.com/usefulengines/EvangelismPublic/tree/main/2026-Q2) - Paul the Apostle's seminal message to the church in Rome.
+- [Course - Church Unity](https://github.com/usefulengines/EvangelismPublic/tree/main/2025-Q3) - A call to Reconciliation and the Obedience of Faith.
+- [Course - Obedience of Faith](https://github.com/usefulengines/EvangelismPublic/tree/main/2026-Q4) - Religion, Worship, Sacrifice, and Obedience
 
 ---
