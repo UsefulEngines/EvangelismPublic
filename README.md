@@ -25,6 +25,7 @@
 
 ## Commentary
 
+- [How Modern Terminology Masks Biblical Truth](2026-Q4/Resources/HowModernTerminologyMasksBiblicalTruth.pdf)
 - [How to discern the Truth](2026-Q2/Devotionals/HowToDiscernTheTruth.pdf)
 - [How to discern the Sacred](2026-Q2/Devotionals/HowToDiscernTheSacred.pdf)
 - [Living between two Righteousness's](2026-Q2/Devotionals/LivingBetweenTwoRighteousness.pdf)
