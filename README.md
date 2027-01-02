@@ -19,7 +19,7 @@
 - [Resource - Faith Tests Across Covenants](2026-Q4/Resources/TheTestsOfFaithAcrossCovenantHistory.pdf)
 - [Resource - The Three Types of God's Will](2026-Q4/Resources/TheThreeTypesOfGodsWill.pdf)
 - [Resource - The Good, Terminology](2026-Q4/Resources/TheGood-Terminology.pdf)
-- [Resource - Progressive Christianity Outcomes - Short](2026-Q4/Resources/ProgressiveChristianityAndTheChurchesOfChrist.pdf)
+- [Resource - Progressive Christianity Outcomes - Churches of Christ](2026-Q4/Resources/ProgressiveChristianityAndTheChurchesOfChrist.pdf)
 - [Resource - The 1 Timothy 2:7-15 Debate](2026-Q1/Resources/1Timothy2-Exegesis.pdf)
 - [Resource - One Test, Two Covenants](2026-Q4/Resources/OneFaithTestTwoCovenants.pdf)
 
